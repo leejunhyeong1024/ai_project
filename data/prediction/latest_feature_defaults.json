@@ -1,6 +1,6 @@
 {
     "vix": 21.67,
-    "dxy": 104.945,
+    "dxy": 104.9,
     "us10y": 5.022,
     "crude_inventory": 459000.0,
     "gpr": 115.5,
@@ -9,7 +9,7 @@
     "oil_infrastructure_attack": 0,
     "news_tone": 0.0,
     "gdelt_avg_tone": 0.0,
-    "current_Dubai": 90.94,
-    "current_Brent": 91.44,
-    "current_WTI": 83.07
+    "current_Dubai": 91.13,
+    "current_Brent": 91.63,
+    "current_WTI": 83.15
 }
